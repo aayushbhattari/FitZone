@@ -17,14 +17,6 @@
 - 🌐 HTML5
 - 🎨 CSS3
 
-## 📸 Project Preview
-
-Add your website screenshot here.
-
-## 🔗 Live Demo
-
-Coming Soon!
-
 ## 👨‍💻 Author
 
 **Aayush Bhattari**
