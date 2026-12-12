@@ -574,10 +574,20 @@ footer a:hover { color: #5ce619; }
 }
 
 @media (max-width: 700px) {
-    #section1 { min-height: 700px; height: auto; padding: 150px 20px 70px; }
+    #section1 {
+        min-height: 700px;
+        height: auto;
+        padding: 150px 20px 70px;
+        background-position: center center;
+    }
     #title { padding: 16px 20px; }
-    nav { flex-direction: column; gap: 14px; }
-    nav img { width: 52px; height: 52px; }
+    nav { flex-direction: column; gap: 14px; width: 100%; }
+    nav img {
+        width: 52px;
+        height: 52px;
+        display: block;
+        margin: 0 auto;
+    }
     #links { justify-content: center; flex-wrap: wrap; gap: 10px 18px; }
     #links a { font-size: 14px; }
     #heading h2 { font-size: clamp(34px, 10vw, 50px); line-height: 1.1; }
@@ -594,7 +604,14 @@ footer a:hover { color: #5ce619; }
     #membership span { margin-top: 0; }
     #membership h1 { margin: 22px 0 32px; font-size: clamp(34px, 10vw, 45px); }
     .cards-container { gap: 20px; }
-    .card { width: 100%; min-width: 0; max-width: 390px; padding: 35px 28px; }
+    .card {
+        /* Override the desktop `flex: 1` basis so plans stack at full width. */
+        flex: 0 0 100%;
+        width: 100%;
+        min-width: 0;
+        max-width: 390px;
+        padding: 35px 28px;
+    }
 
     #section4 { padding: 60px 20px; }
     #section4 span { margin-top: 0; }
